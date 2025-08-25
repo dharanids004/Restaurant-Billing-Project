@@ -1,0 +1,7 @@
+id,name,category,price,gst_percent
+1,Margherita Pizza,Main,250.00,5
+2,Veg Burger,Main,120.00,5
+3,French Fries,Sides,80.00,5
+4,Cold Coffee,Beverage,90.00,5
+5,Paneer Butter Masala,Main,220.00,5
+6,Garlic Naan,Sides,30.00,5

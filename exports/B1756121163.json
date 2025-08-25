@@ -1,0 +1,30 @@
+{
+  "bill_id": "B1756121163",
+  "mode": "TAKEAWAY",
+  "items": [
+    {
+      "id": 1,
+      "name": "Margherita Pizza",
+      "price": 250.0,
+      "qty": 1
+    },
+    {
+      "id": 4,
+      "name": "Cold Coffee",
+      "price": 90.0,
+      "qty": 1
+    },
+    {
+      "id": 5,
+      "name": "Paneer Butter Masala",
+      "price": 220.0,
+      "qty": 1
+    }
+  ],
+  "subtotal": 560.0,
+  "gst": 28.0,
+  "discount": 557.2,
+  "total": 30.8,
+  "payment_method": "Cash",
+  "timestamp": "2025-08-25 16:56:03"
+}

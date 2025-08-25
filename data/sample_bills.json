@@ -1,0 +1,103 @@
+[
+  {
+    "bill_id": "B001",
+    "mode": "Dine-In",
+    "items": [
+      {
+        "id": "1",
+        "name": "Margherita Pizza",
+        "qty": 2,
+        "price": 250.0
+      },
+      {
+        "id": "6",
+        "name": "Garlic Naan",
+        "qty": 3,
+        "price": 30.0
+      }
+    ],
+    "subtotal": 610.0,
+    "gst": 30.5,
+    "discount": 0.0,
+    "total": 640.5,
+    "payment_method": "Cash",
+    "timestamp": "2025-08-25 12:10:00"
+  },
+  {
+    "bill_id": "B002",
+    "mode": "Takeaway",
+    "items": [
+      {
+        "id": "2",
+        "name": "Veg Burger",
+        "qty": 1,
+        "price": 120.0
+      },
+      {
+        "id": "3",
+        "name": "French Fries",
+        "qty": 1,
+        "price": 80.0
+      }
+    ],
+    "subtotal": 200.0,
+    "gst": 10.0,
+    "discount": 0.0,
+    "total": 210.0,
+    "payment_method": "UPI",
+    "timestamp": "2025-08-25 13:00:00"
+  },
+  {
+    "bill_id": "B003",
+    "mode": "Dine-In",
+    "items": [
+      {
+        "id": "4",
+        "name": "Cold Coffee",
+        "qty": 3,
+        "price": 90.0
+      }
+    ],
+    "subtotal": 270.0,
+    "gst": 13.5,
+    "discount": 20.0,
+    "total": 263.5,
+    "payment_method": "Card",
+    "timestamp": "2025-08-24 19:30:00"
+  },
+  {
+    "bill_id": "B004",
+    "mode": "Takeaway",
+    "items": [
+      {
+        "id": "5",
+        "name": "Paneer Butter Masala",
+        "qty": 1,
+        "price": 220.0
+      },
+      {
+        "id": "6",
+        "name": "Garlic Naan",
+        "qty": 2,
+        "price": 30.0
+      }
+    ],
+    "subtotal": 280.0,
+    "gst": 14.0,
+    "discount": 0.0,
+    "total": 294.0,
+    "payment_method": "Cash",
+    "timestamp": "2025-08-23 18:00:00"
+  },
+  {
+    "bill_id": "B005",
+    "mode": "Dine-In",
+    "items": [],
+    "subtotal": 0.0,
+    "gst": 0.0,
+    "discount": 0.0,
+    "total": 0.0,
+    "payment_method": "Cash",
+    "timestamp": "2025-08-22 11:00:00"
+  }
+]
